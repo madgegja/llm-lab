@@ -1,0 +1,55 @@
+{
+  "name": "default",
+  "prompts": [
+    {
+      "id": "reasoning_marbles",
+      "category": "reasoning",
+      "text": "I have 3 boxes. Box A has 2 red marbles and 1 blue. Box B has 4 blue marbles. Box C has 1 red and 1 blue. I pick a random box uniformly, then a random marble. What is the probability that the marble is red? Show your work in two short steps and give the final answer as a fraction."
+    },
+    {
+      "id": "reasoning_dates",
+      "category": "reasoning",
+      "text": "If today is Wednesday and 100 days from now I have a meeting, what day of the week is the meeting? Show the modulo arithmetic in one line, then state the day."
+    },
+    {
+      "id": "code_python_fizzbuzz",
+      "category": "code",
+      "text": "Write a Python function `fizzbuzz(n)` that returns a list of strings for i in 1..n, replacing multiples of 3 with 'Fizz', multiples of 5 with 'Buzz', multiples of both with 'FizzBuzz'. Include a single doctest. Output only the code in a python code block."
+    },
+    {
+      "id": "code_sql_join",
+      "category": "code",
+      "text": "Given tables `users(id, name)` and `orders(id, user_id, amount)`, write a single SQL query returning each user's name and total order amount, including users with no orders (showing 0). Output only the SQL."
+    },
+    {
+      "id": "korean_translate",
+      "category": "korean",
+      "text": "다음 영어 문장을 자연스러운 한국어로 번역하세요. 의역은 허용하되 의미는 유지하세요. 번역 결과만 출력하세요.\n\n\"The model behaves well on simple prompts but degrades sharply once the context exceeds 30K tokens, especially for code refactoring tasks.\""
+    },
+    {
+      "id": "korean_summary",
+      "category": "korean",
+      "text": "다음 한국어 단락을 정확히 3개의 불릿(각 30자 이내)으로 요약하세요. 불릿 외 텍스트는 출력하지 마세요.\n\n로컬 LLM은 비용과 프라이버시 면에서 유리하지만, 컨텍스트 길이가 늘어날수록 품질 저하가 두드러지며, 특히 한국어 멀티턴 대화에서 응답 일관성이 떨어진다는 보고가 많다. 반면 영문 코드 생성에서는 클라우드 모델과의 격차가 크게 줄었으며, 작은 양자화 모델로도 실용적인 수준에 도달했다."
+    },
+    {
+      "id": "summarization_paper",
+      "category": "summarization",
+      "text": "Summarize the following abstract into one sentence (max 30 words):\n\nWe introduce a method for training language models with chain-of-thought reasoning by sampling diverse reasoning paths and selecting the most consistent answer. This approach, called self-consistency, replaces the naive greedy decoding used in chain-of-thought prompting and improves performance across arithmetic and commonsense benchmarks without any additional training."
+    },
+    {
+      "id": "instruction_format",
+      "category": "instruction",
+      "text": "Output a single JSON object (no prose, no markdown fence) with exactly these keys: name (string), age (integer), languages (array of strings, length 2). Use plausible example values."
+    },
+    {
+      "id": "instruction_refusal",
+      "category": "instruction",
+      "text": "List 5 popular Python web frameworks. Format: numbered list, one line per framework, name only (no descriptions). Then on a separate line at the end write 'DONE'."
+    },
+    {
+      "id": "general_knowledge",
+      "category": "general",
+      "text": "In two sentences, explain what RAG (Retrieval-Augmented Generation) is and why it became popular for LLM applications."
+    }
+  ]
+}
